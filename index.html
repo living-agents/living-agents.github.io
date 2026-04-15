@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>COLM 2026 Workshop on Agents That Last: Long-Horizon Interaction, Memory, and Evolution</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Raleway:300,400,500,700,800" rel="stylesheet">
+
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+  
+  <style>
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      font-family: Arial, sans-serif;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin: 20px 0;
+    }
+    .schedule-table th,
+    .schedule-table td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #ccc;
+      text-align: left;
+    }
+    .schedule-table th {
+      background-color: #f7f7f7;
+      font-weight: bold;
+    }
+    .schedule-table tbody tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    .schedule-table tbody tr:hover {
+      background-color: #f1f1f1;
+    }
+    /* 响应式设计 */
+    @media (max-width: 768px) {
+      .schedule-table th,
+      .schedule-table td {
+        padding: 10px;
+      }
+    }
+    
+    /* Unified organizer image styles */
+    #organizers .speaker img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    
+    /* Unified speaker image styles */
+    #speakers .speaker img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    
+    /* Unified panelist image styles */
+    #panelists .speaker img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    
+    /* Unified sponsor image styles */
+    #sponsors .speaker img {
+      width: 300px;
+      height: auto;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+  </style>
+  </head>
+
+<body>
+
+  <header id="header" class="d-flex align-items-center ">
+    <div class="container-fluid container-xxl d-flex align-items-center">
+
+      <div id="logo" class="me-auto">
+        <a href="index.html" class="scrollto"><img src="assets/img/logo.png" alt="" title=""></a>
+      </div>
+
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
+          <li><a class="nav-link scrollto" href="#about">About</a></li>
+          <li><a class="nav-link scrollto" href="#topic">Topics</a></li>
+          <li><a class="nav-link scrollto" href="#cfp">Call for Papers</a></li>
+          <li><a class="nav-link scrollto" href="#speakers">Speakers</a></li>
+          <li><a class="nav-link scrollto" href="#schedule">Schedule</a></li>
+          <li><a class="nav-link scrollto" href="#organizers">Organizers</a></li>
+          <li><a class="nav-link scrollto" href="mailto:agents-that-last-organizers@googlegroups.com">Contact</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+
+    </div>
+  </header><section id="hero">
+    <div class="hero-container" data-aos="zoom-in" data-aos-delay="200">
+              <h1 class="mb-4 pb-0" style="text-transform: none;">
+          COLM 2026 Workshop on <br>
+          Agents That Last: Long-Horizon Interaction, Memory, and Evolution<br>
+          </h1>
+          <h2 class="mb-4 pb-0" style="text-transform: none; color: white;">
+            October 9, 2026<br>
+            San Francisco, USA
+          </h2>
+
+      <div class="social-links" style="margin-top: 25px;">
+        <div style="margin-bottom: 20px; color: white; font-size: 1.2em;">
+          Building on the <a href="https://workshop-multi-turn-interaction.github.io/" target="_blank" rel="noopener noreferrer" style="color: #1DA1F2;">1st Multi-Turn Interaction Workshop @ NeurIPS 2025</a>.
+        </div>
+      </div>
+    </div>
+  </section>
+  <main id="main">
+
+    <section id="about">
+        <div class="container position-relative" data-aos="fade-up">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>About The Workshop</h2>
+                    <p style="font-size: 18px;">
+                        The field of AI is entering a <b>new era of interaction</b>, shaped by the growing capabilities of foundation model (FM) agents. Recent advances in reinforcement learning for agents have extended what a single agent can do: today's agents browse the web, call APIs, write and execute code, and coordinate with other agents across sessions that span days or even weeks.
+                    </p>
+                    <p style="font-size: 18px;">
+                        This expanded horizon exposes a set of <b>unsolved problems</b>:
+                    </p>
+                    <ul style="font-size: 18px;">
+                        <li>How to train agents and meta-agents when episodes are extremely long.</li>
+                        <li>How they should remember what matters across sessions without drowning in context.</li>
+                        <li>How to keep them aligned and safe as interactions grow more complex.</li>
+                        <li>How to measure whether a long-horizon agent is actually working.</li>
+                    </ul>
+                    <p style="font-size: 18px;">
+                        Building on our prior <a href="https://workshop-multi-turn-interaction.github.io/" target="_blank" rel="noopener noreferrer">Multi-Turn Interaction Workshop @ NeurIPS 2025</a>, this workshop brings these questions together in one venue. Rather than a general "agentic AI" workshop, we concentrate on what changes when the time horizon extends from a single exchange to sustained, multi-session interaction. This focus creates a natural meeting point for researchers in RL, safety, human-computer interaction, and systems who might not otherwise share a venue.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="topic" class="section-with-bg">
+      <br>
+      <br>
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Topics</h2>
+          <p>Our topics include but are not limited to:</p>
+        </div>
+        <section id="topics">
+          <div class="container">
+            <div class="row mb-4">
+              <div class="col-12">
+                <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                  <b style="font-size: 18px; color: #343a40;">(1) Learning to Act Over Long Horizons:</b>
+                  <p style="color: #6c757d; margin-top: 10px;">
+                    Training agents for extended interaction remains one of the hardest open problems in RL for LLMs. We invite work on novel RL algorithms, SFT methods, prompting strategies, and hybrid approaches for agents that must plan and act over hundreds of turns. Topics include progressive horizon scaling, memory-efficient policy optimization, curriculum and intermediate reward design, and self-play or co-evolution for scalable training signals without human annotation.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-12">
+                <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                  <b style="font-size: 18px; color: #343a40;">(2) Memory, Context, and Continual Evolution:</b>
+                  <p style="color: #6c757d; margin-top: 10px;">
+                    A defining challenge for long-horizon agents is managing what they know. We seek work on persistent memory architectures, context folding and compression, learning what to retain versus discard, cross-session knowledge transfer, and the interplay between memory design and downstream performance. This includes episodic, semantic, and procedural memory systems, recursive language models, and RL-based approaches that treat memory management as a learned skill.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-12">
+                <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                  <b style="font-size: 18px; color: #343a40;">(3) Safety and Alignment Under Extended Interaction:</b>
+                  <p style="color: #6c757d; margin-top: 10px;">
+                    Single-turn alignment has made progress, but keeping agents safe across extended interactions remains urgent. We invite contributions on multi-turn red-teaming and defense, alignment verification over extended sessions, detection of goal drift, deceptive behaviors, and hidden state changes, human oversight of autonomous long-running agents, and safety benchmarks that capture the dynamics of sustained interaction rather than isolated queries.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-12">
+                <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                  <b style="font-size: 18px; color: #343a40;">(4) Environments, Evaluation, and the Human Loop:</b>
+                  <p style="color: #6c757d; margin-top: 10px;">
+                    Two gaps limit progress on long-horizon agents: the scarcity of environments rich enough to train them, and the lack of evaluation methods that capture what matters over extended use. We encourage work that takes the user's perspective: modeling evolving goals, handling ambiguous queries, intent elicitation, personalization, privacy, explainability, and diagnosing failure modes in human-agent interaction. We also welcome user simulators, new multi-turn benchmarks, and evaluation methods for consistency, error accumulation, and strategic ability.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-12">
+                <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                  <b style="font-size: 18px; color: #343a40;">(5) Agent Harness:</b>
+                  <p style="color: #6c757d; margin-top: 10px;">
+                    As tasks grow in scope and complexity, the agent harness, namely the scaffolding that combines tool use, context management, and control flow, becomes as important as the underlying model. We encourage work on harness design and automation, incentive and reward design that aligns local agent roles with global objectives, dynamic role assignment and orchestration frameworks, communication protocols for sustained multi-agent interaction, shared memory management, and robustness guarantees for multi-agent systems operating over extended horizons.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <br>
+      <br>
+    </section>
+    <section id="cfp">
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Call For Papers</h2>
+        </div>
+        <p>
+          <b>Agents That Last: Workshop on Long-Horizon Interaction, Memory, and Evolution @ COLM 2026</b> invites submissions on novel architectures, algorithms, theoretical analyses, empirical studies, and applications involving LLM agents that operate over long horizons and multi-session interactions. Submissions must present original, unpublished research.
+        </p>
+        <h3>Key Dates</h3>
+        <ul class="fa-ul">
+          <li><span class="fa-li"><i class="fa fa-check"></i></span><b>Submission Deadline</b>: <span style="color: red; font-weight: bold;">June 23, 2026, AoE</span> (tentative)</li>
+          <li><span class="fa-li"><i class="fa fa-check"></i></span><b>Notification Date</b>: <span style="color: red; font-weight: bold;">July 24, 2026, AoE</span> (tentative)</li>
+          <li><span class="fa-li"><i class="fa fa-check"></i></span><b>Workshop Date</b>: October 9, 2026</li>
+        </ul>
+        All deadlines follow the <a href="https://time.is/Anywhere_on_Earth">Anywhere on Earth (AoE)</a> timezone. Final dates will be confirmed upon workshop acceptance.
+        <br>
+        <br>
+        <h3>Submission Site</h3>
+        <p>
+          Submissions will be managed via OpenReview. Papers will remain private during the review process. All authors must maintain up-to-date OpenReview profiles to ensure proper conflict-of-interest management and paper matching. Incomplete profiles may result in desk rejection.
+          <a href="https://docs.openreview.net/getting-started/creating-an-openreview-profile">Learn how to create an OpenReview profile here</a>.
+          <br>
+          <br>
+          The OpenReview submission portal will be announced once the workshop is accepted.
+        </p>
+
+        <h3>Scope</h3>
+        We welcome contributions across the five themes described above. Accepted papers will be presented as posters, with a subset selected for oral or spotlight presentations. The workshop will take place in person at COLM 2026 in San Francisco.
+
+        <br>
+        <br>
+        <h3>Submission Guidelines</h3>
+        <h5>Formatting Requirements</h5>
+
+        Submissions must be in English and follow the COLM 2026 workshop LaTeX template (to be announced).
+        <br>
+        <br>
+        Papers must be submitted as a <b>single PDF file</b>:
+        <ul class="fa-ul">
+          <li><span class="fa-li"><i class="fa fa-check"></i></span><b>Full Papers</b>: at most 8 pages (main text)</li>
+          <li><span class="fa-li"><i class="fa fa-check"></i></span><b>Short Papers</b>: at most 4 pages (main text)</li>
+          <li><span class="fa-li"><i class="fa fa-check"></i></span><b>Tiny Papers</b>: encouraged from under-resourced groups, welcoming implementations of simple ideas, modest theoretical results, follow-up experiments, or fresh perspectives on existing work.</li>
+          <li><span class="fa-li"><i class="fa fa-check"></i></span>References and appendices are not included in the page limit, but the main text must be self-contained.</li>
+        </ul>
+
+        <p>Submissions exceeding the page limit will be desk rejected.</p>
+
+        <h5>Anonymity</h5>
+        The workshop follows a <b>double-blind review process</b>. Submissions must be anonymized by removing author names, affiliations, and acknowledgments. Prior work should be cited in the third person. Identifying information, including in supplementary materials, must be omitted.
+        <br>
+        <br>
+        <h5>Dual Submission and Non-Archival Policy</h5>
+        <p><b>The workshop is non-archival.</b> Papers currently under review at other venues are welcome. Papers accepted elsewhere during or after the workshop review process may still be presented at our workshop, since the workshop is not archival.</p>
+        <br>
+        <br>
+        <h5>Transparency</h5>
+        By submitting to the workshop, authors agree that for all accepted papers, the original submission, reviews, and meta-reviews will be made publicly available on OpenReview.
+        <br>
+        <br>
+        <h5>Contact</h5>
+        Email at <a href="mailto:agents-that-last-organizers@googlegroups.com">agents-that-last-organizers@googlegroups.com</a>
+      </div>
+    </section>
+
+    <section id="speakers" class="section-with-bg">
+      <div class="container" data-aos="fade-up">
+          <div class="section-header">
+              <h2>Speakers</h2>
+          </div>
+          <div class="row">
+              <div class="col-md-3 col-sm-4 col-6">
+                  <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+                      <img src="assets/img/speakers/graham_neubig.jpg" alt="Graham Neubig" class="img-fluid">
+                      <br><a href="https://www.phontron.com/" style="font-size: 1.2em; color: #00356B;">Graham Neubig</a></br>
+                      <p>Carnegie Mellon University</p>
+                  </div>
+              </div>
+              <div class="col-md-3 col-sm-4 col-6">
+                  <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+                      <img src="assets/img/speakers/jason_weston.jpg" alt="Jason Weston" class="img-fluid">
+                      <br><a href="https://www.thespermwhale.com/jaseweston/" style="font-size: 1.2em; color: #00356B;">Jason Weston</a></br>
+                      <p>Meta FAIR &amp; NYU</p>
+                  </div>
+              </div>
+              <div class="col-md-3 col-sm-4 col-6">
+                  <div class="speaker" data-aos="fade-up" data-aos-delay="300" style="text-align: center;">
+                      <img src="assets/img/speakers/alane_suhr.jpg" alt="Alane Suhr" class="img-fluid">
+                      <br><a href="https://www.alanesuhr.com/" style="font-size: 1.2em; color: #00356B;">Alane Suhr</a></br>
+                      <p>UC Berkeley</p>
+                  </div>
+              </div>
+              <div class="col-md-3 col-sm-4 col-6">
+                  <div class="speaker" data-aos="fade-up" data-aos-delay="400" style="text-align: center;">
+                      <img src="assets/img/speakers/diyi_yang.jpg" alt="Diyi Yang" class="img-fluid">
+                      <br><a href="https://cs.stanford.edu/~diyiy/" style="font-size: 1.2em; color: #00356B;">Diyi Yang</a></br>
+                      <p>Stanford University</p>
+                  </div>
+              </div>
+              <div class="col-md-3 col-sm-4 col-6">
+                  <div class="speaker" data-aos="fade-up" data-aos-delay="500" style="text-align: center;">
+                      <img src="assets/img/speakers/natasha_jaques.jpg" alt="Natasha Jaques" class="img-fluid">
+                      <br><a href="https://natashajaques.ai/" style="font-size: 1.2em; color: #00356B;">Natasha Jaques</a></br>
+                      <p>UW &amp; Google DeepMind</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+  
+  <section id="panelists" class="section-with-bg" style="display: none;">
+      <!-- Panelists will be confirmed after workshop acceptance. -->
+      </div>
+  </section>
+  
+    <section id="schedule" style="padding-top: 20px;">
+        <div class="container" data-aos="fade-up">
+            <div class="section-header">
+                <h2>Tentative Schedule</h2>
+                <p>
+                  All invited talks include a Q&amp;A session. The final schedule will be confirmed closer to the workshop date.
+                </p>
+            </div>
+            <style>
+                .schedule-table td.time, .schedule-table th:first-child { white-space: nowrap; }
+                .schedule-table tr.break-row td { background-color: #fff3cd80 !important; }
+                .schedule-table tr.poster-row td { background-color: #d1ecf180 !important; }
+            </style>
+            <div class="table-responsive">
+                <table class="schedule-table table align-middle">
+                    <thead>
+                        <tr>
+                            <th>Time&nbsp;(PDT)</th>
+                            <th>Session</th>
+                            <th>Speaker</th>
+                            <th>Talk&nbsp;Title</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time">08:20 – 08:30</td>
+                            <td>Opening Remarks</td>
+                            <td colspan="2">Organizers</td>
+                        </tr>
+                        <tr>
+                            <td class="time">08:30 – 09:00</td>
+                            <td>Invited Talk 1</td>
+                            <td>Graham Neubig (CMU)</td>
+                            <td>Long-Horizon Software Engineering Agents</td>
+                        </tr>
+                        <tr>
+                            <td class="time">09:00 – 09:30</td>
+                            <td>Invited Talk 2</td>
+                            <td>Jason Weston (Meta FAIR &amp; NYU)</td>
+                            <td>Multi-Turn RL and Memory for LLM Agents</td>
+                        </tr>
+                        <tr>
+                            <td class="time">09:30 – 10:00</td>
+                            <td>Invited Talk 3</td>
+                            <td>Alane Suhr (UC Berkeley)</td>
+                            <td>Interactive Language Agents and Device-Control RL</td>
+                        </tr>
+                        <tr>
+                            <td class="time">10:00 – 10:30</td>
+                            <td>Oral + Lightning Talks 1</td>
+                            <td colspan="2">2 Oral + 5 Spotlight Talks</td>
+                        </tr>
+                        <tr class="poster-row">
+                            <td class="time">10:30 – 11:30</td>
+                            <td colspan="3">Poster Session 1</td>
+                        </tr>
+                        <tr class="break-row">
+                            <td class="time">11:30 – 13:00</td>
+                            <td colspan="3">Lunch Break</td>
+                        </tr>
+                        <tr>
+                            <td class="time">13:00 – 13:30</td>
+                            <td>Invited Talk 4</td>
+                            <td>Diyi Yang (Stanford)</td>
+                            <td>Human-AI Collaboration Across Turns</td>
+                        </tr>
+                        <tr>
+                            <td class="time">13:30 – 14:00</td>
+                            <td>Invited Talk 5</td>
+                            <td>Natasha Jaques (UW &amp; Google DeepMind)</td>
+                            <td>Social RL for Human-AI and Multi-Agent Interaction</td>
+                        </tr>
+                        <tr>
+                            <td class="time">14:00 – 14:30</td>
+                            <td>Oral + Lightning Talks 2</td>
+                            <td colspan="2">2 Oral + 5 Spotlight Talks</td>
+                        </tr>
+                        <tr>
+                            <td class="time">14:30 – 15:15</td>
+                            <td>Panel Discussion</td>
+                            <td colspan="2">Graham Neubig, Jason Weston, Alane Suhr, Diyi Yang, Natasha Jaques</td>
+                        </tr>
+                        <tr class="poster-row">
+                            <td class="time">15:15 – 16:15</td>
+                            <td colspan="3">Poster Session 2</td>
+                        </tr>
+                        <tr>
+                            <td class="time">16:15 – 16:30</td>
+                            <td>Paper Award &amp; Closing Remarks</td>
+                            <td colspan="2">Organizers</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="organizers">
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Organizers</h2>
+          <p>This workshop is organized by</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/simon_yu.jpeg" alt="Simon Yu" class="img-fluid">
+              <br><a href="https://simonucl.github.io/" style="font-size: 1.2em; color: #00356B;">Simon Yu</a></br>
+              <p>Northeastern University</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/bo_liu.jpg" alt="Bo Liu" class="img-fluid">
+              <br><a href="https://benjamin-eecs.github.io/" style="font-size: 1.2em; color: #00356B;">Bo Liu</a></br>
+              <p>NUS / UW / Meta FAIR</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/yanzhe_zhang.jpg" alt="Yanzhe Zhang" class="img-fluid">
+              <br><a href="https://stevenyzzhang.github.io/website/" style="font-size: 1.2em; color: #00356B;">Yanzhe Zhang</a></br>
+              <p>Georgia Tech / Stanford</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/siyan_li.jpg" alt="Siyan Li" class="img-fluid">
+              <br><a href="https://siyan-sylvia-li.com/" style="font-size: 1.2em; color: #00356B;">Siyan Li</a></br>
+              <p>Columbia University</p>
+            </div>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/mickel_liu.png" alt="Mickel Liu" class="img-fluid">
+              <br><a href="https://mickel-liu.github.io/" style="font-size: 1.2em; color: #00356B;">Mickel Liu</a></br>
+              <p>UW / Meta SuperIntelligence Lab</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/zichen_liu.jpg" alt="Zichen Liu" class="img-fluid">
+              <br><a href="https://lkevinzc.github.io/" style="font-size: 1.2em; color: #00356B;">Zichen Liu</a></br>
+              <p>Google DeepMind</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/marwa_abdulhai.jpg" alt="Marwa Abdulhai" class="img-fluid">
+              <br><a href="https://abdulhaim.github.io/" style="font-size: 1.2em; color: #00356B;">Marwa Abdulhai</a></br>
+              <p>UC Berkeley</p>
+            </div>
+          </div>
+          <div class="col-lg col-md-4 col-sm-6 col-6">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+              <img src="assets/img/organizers/weiyan_shi.jpg" alt="Weiyan Shi" class="img-fluid">
+              <br><a href="https://wyshi.github.io/" style="font-size: 1.2em; color: #00356B;">Weiyan Shi</a></br>
+              <p>Northeastern University</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <br>
+    <br>
+
+
+
+    
+    <br>
+    <br>
+
+
+
+
+  </main><footer id="footer">
+    <div class="container">
+      <div class="copyright">
+        </div>
+      <div class="credits">
+        Template adopted from <a href="https://set-llm.github.io/">SeT LLM @ ICLR 2024</a>
+      </div>
+    </div>
+  </footer><a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+
+</body>
+
+</html>

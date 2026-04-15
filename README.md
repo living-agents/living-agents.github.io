@@ -1,8 +1,6 @@
-# Agents That Last: Workshop on Long-Horizon Interaction, Memory, and Evolution @ COLM 2026
+# Workshop on Living Agents: Long-Horizon Interaction, Memory, and Human-AI Co-Evolution @ COLM 2026
 
-Website for the workshop on long-horizon LLM agent interactions to be held at COLM 2026 (San Francisco, October 9, 2026).
-
-This is the proposal-stage site. Final dates, submission portal, and program will be updated after workshop acceptance.
+**Proposal-stage site.** Submitted to COLM 2026 (San Francisco, October 9, 2026). Final dates, submission portal, and program will be updated after workshop acceptance.
 
 ## Local preview
 
@@ -13,7 +11,7 @@ python3 -m http.server 8000
 
 ## Deployment
 
-Hosted via GitHub Pages at `https://agents-that-last.github.io/`.
+Will be hosted via GitHub Pages once the org is created.
 
 ## Template
 
